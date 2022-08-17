@@ -1,1 +1,3 @@
 I wrote the original program in a single morning. I have revisioned the initially pretty low quality code twice before uploading. Don't expect a high degree of accuracy or earth shattering graphics. Think of what might have made an okay screen saver during the late 80's or 90's to get an idea of what to expect. This project might be of interest for those wanting to learn the basics of grahpics programming in vb6.
+
+See the Help.txt file in the program's documents folder for keys and mouse functions.
